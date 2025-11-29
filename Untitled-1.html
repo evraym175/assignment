@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+//q 1
+var evraym = Number("123") + 7;
+console.log(evraym);
+
+//q 2
+
+function falseChek(value) {
+    if (!value) {
+        return "Invalid"
+    }
+    return value;
+}
+console.log(falseCheck(0));
+
+
+//q3
+for (var i = 1; i <= 10; i++) {
+if (i % 2 == 0) {
+    continue;
+  }
+  console.log(i);
+}
+
+//q4
+var numbers = [1, 2, 3, 4, 5];
+var evenNumbers = numbers.filter(function(num) {
+  return num % 2 == 0;
+});
+console.log(evenNumbers);
+
+//q5
+var firstArray = [1, 2, 3];
+var secondArray = [4, 5, 6];
+var mergedArray = [...firstArray, ...secondArray];
+console.log(mergedArray);
+
+//q6
+
+function getDayOfWeek(dayNumber) {
+var dayName;
+switch(dayNumber) {
+    case 1:
+      dayName = "Sunday";
+      break;
+    case 2:
+      dayName = "Monday";
+      break;
+    case 3:
+      dayName = "Tuesday";
+      break;
+    case 4:
+      dayName = "Wednesday";
+      break;
+    case 5:
+      dayName = "Thursday";
+      break;
+    case 6:
+      dayName = "Friday";
+      break;
+    case 7:
+      dayName = "Saturday";
+      break;
+    default:
+      dayName = "Invalid day";
+      break;
+  }
+  return dayName;
+}
+var day = getDayOfWeek(2);
+console.log(day);
+
+//q7
+var strings = ["a", "ab", "abc"];
+var lengths = strings.map(function(str) {
+  return str.length;
+});
+console.log(lengths);
+
+//q8
+
+function checkDivisibility(num) {
+var divisibleBy3 = num % 3 == 0;
+var divisibleBy5 = num % 5 == 0;
+
+  if (divisibleBy3 == true && divisibleBy5 == true) {
+    return "Divisible by both";
+  } else if (divisibleBy3 == true) {
+    return "Divisible by 3";
+  } else if (divisibleBy5 == true) {
+    return "Divisible by 5";
+  } else {
+    return "Not divisible by 3 or 5";
+  }
+}
+var divisibilityResult = checkDivisibility(15);
+console.log(divisibilityResult);
+
+//q9
+var square = function(num) {
+  return num * num;
+};
+var squareResult = square(5);
+console.log(squareResult);
+
+//q10 (was not able to understand it easily so i used ai and i memorized the method)
+
+function formatPerson(person) {
+var name = person.name;
+var age = person.age;
+var message = name + " is " + age + " years old";
+  return message;
+}
+var person = { name: 'John', age: 25 };
+var personInfo = formatPerson(person);
+console.log(personInfo);
+
+//q11
+
+function sum(num1, num2, num3, num4, num5) {
+var total = num1 + num2 + num3 + num4 + num5;
+  return total;
+}
+var sumResult = sum(1, 2, 3, 4, 5);
+console.log(sumResult);
+
+//q12
+//apologies fot not being able to solve it 
+
+
+//q13
+function findLargest(arr) {
+var largest = arr[0];
+  for (var i = 1; i < arr.length; i++) {
+    if (arr[i] > largest) {
+      largest = arr[i];
+    }
+  }
+  return largest;
+}
+var largestNumber = findLargest([1, 3, 7, 2, 4]);
+console.log(largestNumber);
+
+//q14
+
+function getKeys(obj) {
+var keys = Object.keys(obj);
+  return keys;
+}
+var myObject = { name: "John", age: 30 };
+var objectKeys = getKeys(myObject);
+console.log(objectKeys);
+
+//q15
+
+function splitString(str) {
+var words = str.split(" ");
+  return words;
+}
+var sentence = "The quick brown fox";
+var wordArray = splitString(sentence);
+console.log(wordArray);
+
+
+//part2
+
+//1_foreach is an array method executes a functionfor each element and doesnt support breaking out early
+//for of is a loop statement that iterates over iterable objects and allows using break and continue
+
+//2-Hoisting is javaScript behavior of moving variable and function declarations to the top of their scope during compilation the temporal dead zone is the period between entering scope and variable initialization where accessing a let or const variable throws a error
+
+//3_== performs type coercion before comparison, converting operands to the same type and === compares both value and type without conversion
+
+//4_try-catch blocks allow catching and handling errors gracefully instead of crashing. in async operations, errors can occur during network requests or promise rejections wrapping async code in try-catch prevents unhandled promise rejections and allows custom error handling
+
+//5_type conversion is when you deliberately convert a value using functions like Number(), String(), or Boolean(). coercion (implicit) happens automatically when javaScript converts types during operations
+</script>
+<body>
+    <h2>part2</h2>
+</body>
+</html>
